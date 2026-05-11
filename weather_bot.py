@@ -9,8 +9,9 @@ from aiogram.fsm.storage.memory import MemoryStorage
 import aiohttp
 
 # ====== НАСТРОЙКИ ======
-BOT_TOKEN = "8674305904:AAHY9Jd-ELMUVeWpZMlwAstMJHVwQf_pGSU"           # Получить у @BotFather
-WEATHER_API_KEY = "4df32cdebc9fdd94236102da9d6d9673"  # Получить на openweathermap.org
+import os
+BOT_TOKEN = os.getenv("8674305904:AAHY9Jd-ELMUVeWpZMlwAstMJHVwQf_pGSU")          # Получить у @BotFather
+WEATHER_API_KEY = os.getenv("4df32cdebc9fdd94236102da9d6d9673")  # Получить на openweathermap.org
 # =======================
 
 logging.basicConfig(level=logging.INFO)
